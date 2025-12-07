@@ -1,12 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { PasswordGeneratorComponent } from './password-generator.component';
 
 @Component({
   selector: 'pw-root',
-  imports: [RouterOutlet],
+  imports: [PasswordGeneratorComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class App {
-  protected readonly title = signal('password-generator');
-}
+export class App {}
